@@ -48,6 +48,13 @@ in
     programs.seahorse.enable = true;            # hasła i klucze (pęk kluczy GNOME, GPG, SSH)
     services.gnome.sushi.enable = true;         # podgląd pliku spacją w Nautilusie
 
+    # Bez usypiania na zasilaniu, część systemowa (ustawienie użytkownika: modules/home/gnome.nix):
+    # ekran logowania GDM ma własne ustawienia, a zamknięcie klapy obsługuje logind.
+    programs.dconf.profiles.gdm.databases = lib.mkBefore [
+      { settings."org/gnome/settings-daemon/plugins/power".sleep-inactive-ac-type = "nothing"; }
+    ];
+    services.logind.settings.Login.HandleLidSwitchExternalPower = "lock";   # tylko blokada ekranu
+
     # Nowa karta terminala otwiera się w bieżącym katalogu
     programs.bash.vteIntegration = true;
 

@@ -126,6 +126,9 @@ in
       "io.gitlab.news_flash.NewsFlash.desktop"
     ];
 
+    # Na zasilaniu laptop nie usypia z bezczynności (na baterii: domyślnie GNOME)
+    "org/gnome/settings-daemon/plugins/power".sleep-inactive-ac-type = "nothing";
+
     # Motyw ikon
     "org/gnome/desktop/interface".icon-theme = "Papirus";
 
