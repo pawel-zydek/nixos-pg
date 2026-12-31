@@ -1,0 +1,28 @@
+diff --git a/src/wsdd.py b/src/wsdd.py
+index dd29577..ebcbced 100755
+--- a/src/wsdd.py
++++ b/src/wsdd.py
+@@ -764,6 +764,7 @@ class WSDClient(WSDUDPMessageHandler):
+         self.remove_outdated_probes()
+ 
+     def handle_packet(self, msg: str, src: Optional[UdpAddress] = None) -> None:
++        self.reply_src = src
+         self.handle_message(msg, src)
+ 
+     def __extract_xaddr(self, xaddrs: str) -> Optional[str]:
+@@ -864,6 +865,15 @@ class WSDClient(WSDUDPMessageHandler):
+             logger.debug('invalid XAddr: {}'.format(xaddr))
+             return
+ 
++        # host name instead of an IP address: use the address the reply came from
++        if self.mch.address.family == socket.AF_INET:
++            parts = urllib.parse.urlsplit(xaddr)
++            try:
++                socket.inet_aton(parts.hostname or '')
++            except OSError:
++                port = ':{}'.format(parts.port) if parts.port else ''
++                xaddr = parts._replace(netloc=self.reply_src.address_str + port).geturl()
++
+         host = None
+         url = xaddr
+         if self.mch.address.family == socket.AF_INET6:
