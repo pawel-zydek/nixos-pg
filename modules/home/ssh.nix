@@ -9,5 +9,11 @@
     settings."*" = {
       AddKeysToAgent = "yes";             # klucz trafia do agenta przy pierwszym użyciu
     };
+    settings."ansible-prod" = {
+      HostName = "10.200.200.10";
+      User = "pzydek";
+      IdentityFile = "~/.ssh/ansible_prod";
+      IdentitiesOnly = true;
+    };
   };
 }
