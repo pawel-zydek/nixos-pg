@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ ... }:
 {
   # Wyłączenie domyślnie włączanego DHCP
   networking.useDHCP = false;
@@ -21,24 +21,6 @@
     # mDNS: Spotify Connect oraz wykrywanie drukarki/skanera (Avahi ma openFirewall = false)
     allowedUDPPorts = [ 5353 ];
   };
-
-  # Wykrywanie serwerów SMB w Nautilusie (Sieć) - tylko w sieci 200.
-  # GVfs sam uruchamia program "wsdd", ale go nie dostarcza. Stały port 3703 na odpowiedzi
-  # (domyślnie losowy) pozwala otworzyć go w zaporze; 3702 to ogłoszenia serwerów.
-  environment.systemPackages =
-    let
-      # Część serwerów (np. NAS) podaje w odpowiedzi nazwę zamiast IP, a laptop nie umie jej
-      # rozwiązać. Z tą poprawką wsdd bierze wtedy adres, z którego przyszła odpowiedź.
-      wsdd = pkgs.wsdd.overrideAttrs (old: {
-        patches = (old.patches or [ ]) ++ [ ../../pkgs/wsdd-adres-ip.patch ];
-      });
-    in
-    [
-      (pkgs.writeShellScriptBin "wsdd" ''
-        exec ${wsdd}/bin/wsdd --ipv4only --interface br200 --source-port 3703 "$@"
-      '')
-    ];
-  networking.firewall.interfaces."br200".allowedUDPPorts = [ 3702 3703 ];
 
   services.resolved.enable = true;
 
