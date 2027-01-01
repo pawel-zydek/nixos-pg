@@ -20,7 +20,6 @@ in
       rygel.enable = false;                     # serwer DLNA
       gnome-browser-connector.enable = false;   # rozszerzenia są w konfiguracji, nie z przeglądarki
       localsearch.enable = false;               # indeksowanie plików w tle
-      gcr-ssh-agent.enable = false;             # agenta SSH uruchamia modules/home/ssh.nix
     };
     services.dleyna.enable = false;             # klient DLNA
 

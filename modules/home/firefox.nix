@@ -13,7 +13,7 @@
     profiles.default = {
       isDefault = true;
       settings = {
-        "browser.startup.homepage" = "about:blank";
+        "browser.startup.homepage" = "about:home";
         "intl.accept_languages" = "pl, en-US, en";
         "browser.newtabpage.activity-stream.showSponsored" = false;
         "browser.newtabpage.activity-stream.showSponsoredTopSites" = false;
