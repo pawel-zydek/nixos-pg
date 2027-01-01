@@ -9,28 +9,34 @@
         xmlUrl="https://www.debian.org/News/news"
         htmlUrl="https://www.debian.org/News/"
         title="Debian News" />
-      <outline text="Debian Security"
-        type="rss"
-        xmlUrl="https://www.debian.org/security/dsa"
-        htmlUrl="https://www.debian.org/security/dsa.rdf"
-        title="Debian Security" />
       <outline text="Debian micronews"
         type="rss"
         xmlUrl="https://micronews.debian.org/feeds/atom.xml"
         htmlUrl="https://micronews.debian.org/"
         title="Debian micronews" />
+      <outline text="Debian Security"
+        type="rss"
+        xmlUrl="https://www.debian.org/security/dsa"
+        htmlUrl="https://www.debian.org/security/dsa.rdf"
+        title="Debian Security" />
     </outline>
     <outline text="Linux" title="Linux">
-      <outline text="This Week in GNOME"
+      <outline text="MWL Books"
         type="rss"
-        xmlUrl="https://thisweek.gnome.org/index.xml"
-        htmlUrl="https://thisweek.gnome.org/"
-        title="This Week in GNOME" />
+        xmlUrl="https://www.tiltedwindmillpress.com/feed/?post_type=product"
+        htmlUrl="https://www.tiltedwindmillpress.com/"
+        title="MWL Books" />
       <outline text="Phoronix"
         type="rss"
         xmlUrl="https://www.phoronix.com/rss.php"
         htmlUrl="https://www.phoronix.com/"
         title="Phoronix" />
+      <outline text="LWN.net" type="rss" xmlUrl="https://lwn.net/headlines/rss" htmlUrl="https://lwn.net/" title="LWN.net" />
+      <outline text="Czas na Linux"
+        type="rss"
+        xmlUrl="https://czasnalinux.pl/index.xml"
+        htmlUrl="https://czasnalinux.pl/"
+        title="Czas na Linux" />
       <outline text="9to5Linux"
         type="rss"
         xmlUrl="https://9to5linux.com/feed"
@@ -46,11 +52,6 @@
         xmlUrl="https://feed.itsfoss.com/"
         htmlUrl="https://itsfoss.com/"
         title="It&apos;s FOSS" />
-      <outline text="MWL Books"
-        type="rss"
-        xmlUrl="https://www.tiltedwindmillpress.com/feed/?post_type=product"
-        htmlUrl="https://www.tiltedwindmillpress.com/"
-        title="MWL Books" />
       <outline text="DistroWatch.com"
         type="rss"
         xmlUrl="https://distrowatch.com/news/dw.xml"
@@ -61,30 +62,29 @@
         xmlUrl="https://www.omgubuntu.co.uk/feed"
         htmlUrl="https://www.omgubuntu.co.uk/"
         title="OMG! Ubuntu" />
-      <outline text="LWN.net" type="rss" xmlUrl="https://lwn.net/headlines/rss" htmlUrl="https://lwn.net/" title="LWN.net" />
-      <outline text="Czas na Linux"
-        type="rss"
-        xmlUrl="https://czasnalinux.pl/index.xml"
-        htmlUrl="https://czasnalinux.pl/"
-        title="Czas na Linux" />
       <outline text="Latest Linux Kernel Versions"
         type="rss"
         xmlUrl="https://www.kernel.org/feeds/kdist.xml"
         htmlUrl="https://www.kernel.org/"
         title="Latest Linux Kernel Versions" />
+      <outline text="This Week in GNOME"
+        type="rss"
+        xmlUrl="https://thisweek.gnome.org/index.xml"
+        htmlUrl="https://thisweek.gnome.org/"
+        title="This Week in GNOME" />
     </outline>
     <outline text="Cyberbezpieczeństwo" title="Cyberbezpieczeństwo">
+      <outline text="The Hacker News"
+        type="rss"
+        xmlUrl="https://feeds.feedburner.com/TheHackersNews"
+        htmlUrl="https://thehackernews.com/"
+        title="The Hacker News" />
       <outline text="Sekurak" type="rss" xmlUrl="https://sekurak.pl/feed/" htmlUrl="https://sekurak.pl/" title="Sekurak" />
       <outline text="EU Security Advisories"
         type="rss"
         xmlUrl="https://cert.europa.eu/publications/security-advisories-rss?utm_source=chatgpt.com"
         htmlUrl="https://cert.europa.eu/publications/security-advisories/"
         title="EU Security Advisories" />
-      <outline text="The Hacker News"
-        type="rss"
-        xmlUrl="https://feeds.feedburner.com/TheHackersNews"
-        htmlUrl="https://thehackernews.com/"
-        title="The Hacker News" />
       <outline text="CERT Polska" type="rss" xmlUrl="https://cert.pl/rss.xml" htmlUrl="https://cert.pl/" title="CERT Polska" />
       <outline text="Niebezpiecznik.pl"
         type="rss"
@@ -98,16 +98,16 @@
         title="Zaufana Trzecia Strona" />
     </outline>
     <outline text="Cyberbezpieczeństwo OT" title="Cyberbezpieczeństwo OT">
-      <outline text="OT Cybersecurity Blog"
-        type="rss"
-        xmlUrl="https://www.dragos.com/blog.rss"
-        htmlUrl="https://www.dragos.com/blog"
-        title="OT Cybersecurity Blog" />
       <outline text="Industrial Cyber"
         type="rss"
         xmlUrl="https://industrialcyber.co/feed/"
         htmlUrl="https://industrialcyber.co/"
         title="Industrial Cyber" />
+      <outline text="OT Cybersecurity Blog"
+        type="rss"
+        xmlUrl="https://www.dragos.com/blog.rss"
+        htmlUrl="https://www.dragos.com/blog"
+        title="OT Cybersecurity Blog" />
       <outline text="ICS Advisories"
         type="rss"
         xmlUrl="https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml"
@@ -120,6 +120,21 @@
         xmlUrl="https://nixos.org/blog/feed.xml"
         htmlUrl="https://nixos.org/blog/"
         title="NixOS News" />
+      <outline text="Announcements - NixOS Discourse"
+        type="rss"
+        xmlUrl="https://discourse.nixos.org/c/announcements/8.rss"
+        htmlUrl="https://discourse.nixos.org/c/announcements/8.md"
+        title="Announcements - NixOS Discourse" />
+      <outline text="Links - NixOS Discourse"
+        type="rss"
+        xmlUrl="https://discourse.nixos.org/c/links/12.rss"
+        htmlUrl="https://discourse.nixos.org/c/links/12.md"
+        title="Links - NixOS Discourse" />
+      <outline text="Commits to nixpkgs:nixos-26.11"
+        type="rss"
+        xmlUrl="https://github.com/NixOS/nixpkgs/commits/nixos-26.11.atom"
+        htmlUrl="https://github.com/NixOS/nixpkgs/commits/nixos-26.11"
+        title="Commits to nixpkgs:nixos-26.11" />
     </outline>
   </body>
 </opml>
