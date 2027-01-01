@@ -132,6 +132,9 @@ in
     # Motyw ikon
     "org/gnome/desktop/interface".icon-theme = "Papirus";
 
+    # Procent naładowania baterii na górnym pasku
+    "org/gnome/desktop/interface".show-battery-percentage = true;
+
     # Tapeta (ekran blokady używa jej rozmytej wersji)
     "org/gnome/desktop/background" = {
       picture-uri = wallpaper;

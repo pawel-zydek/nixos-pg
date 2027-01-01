@@ -10,6 +10,8 @@
       };
       pull.rebase = true;
       init.defaultBranch = "main";
+      # `git sync`: commit wszystkich zmian (DELL_data_godzina), pobranie i wypchnięcie
+      alias.sync = "!git add -A && (git diff --cached --quiet || git commit -m DELL_$(date +%F_%H:%M)) && git pull --no-rebase --no-edit && git push";
       # token trzymany w pęku kluczy GNOME zamiast jawnym tekstem w ~/.git-credentials
       credential.helper = "libsecret";
     };
