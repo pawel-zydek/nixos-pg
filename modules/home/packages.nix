@@ -21,7 +21,28 @@
     remmina                       # Klient VNC i RDP
     impression                    # Impresja - zapisywanie obrazów ISO na USB
     keepassxc                     # Menadżer haseł (Bitwarden jest w pakietach systemowych)
+
+    # --- Programy terminalowe ---
+    ttt                           # Edytor/IDE
+    lnav                          # Przeglądarka logów
+    usbtree                       # Drzewo urządzeń USB
+    weathr                        # Pogoda (ustawienia niżej)
   ];
+
+  # Pogoda w terminalu: Piekary Śląskie (bez wykrywania położenia po adresie IP)
+  xdg.configFile."weathr/config.toml".text = ''
+    [location]
+    latitude = 50.38
+    longitude = 18.95
+    auto = false
+    city = "Piekary Śląskie"
+    display = "city"
+
+    [units]
+    temperature = "celsius"
+    wind_speed = "kmh"
+    precipitation = "mm"
+  '';
 
   # LibreOffice jest w nixpkgs jednym pakietem, więc zbędne moduły są tylko ukryte w menu
   # (zostają Writer, Calc i Impress).
