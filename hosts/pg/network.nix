@@ -8,8 +8,8 @@
     "interface-name:enp2s0"        # karta w laptopie (br100)
     "interface-name:dock100"       # karta w stacji (br100)
     "interface-name:dock200"       # karta w stacji (br200)
-    "interface-name:br100"
-    "interface-name:br200"
+    "interface-name:br100"         # mostek sieci 100
+    "interface-name:br200"         # mostek sieci 200
     "interface-name:virbr*"        # NAT libvirta
     "interface-name:vnet*"         # karty uruchomionych VM
   ];
@@ -22,11 +22,13 @@
     allowedUDPPorts = [ 5353 ];
   };
 
+  # Uruchomienie lokalnego pośrednika DNS
   services.resolved.enable = true;
 
+  # Zarządzanie resztą sieci
   systemd.network = {
     enable = true;
-    wait-online.enable = false;    # start nie czeka na kable ani mostki
+    wait-online.enable = false;    # start nie czeka na link na połączeniach
 
     # Karty USB w stacji dokującej mają ścieżkowe nazwy dłuższe niż 15 znaków
     # (np. enp0s13f0u1u3u3u4), więc jądro zostawia im ethN, a N zależy od kolejności
@@ -42,6 +44,7 @@
       };
     };
 
+    # Mostki sieciowe
     netdevs = {
       "20-br100".netdevConfig = { Kind = "bridge"; Name = "br100"; };
       "21-br200".netdevConfig = { Kind = "bridge"; Name = "br200"; };

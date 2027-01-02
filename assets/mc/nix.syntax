@@ -1,0 +1,92 @@
+# Kolorowanie składni Nix dla mcedit
+# Opis formatu: man mcedit, rozdział "SYNTAX HIGHLIGHTING"
+
+context default
+    # Słowa kluczowe języka
+wholechars abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-'
+    keyword whole let yellow
+    keyword whole in yellow
+    keyword whole with yellow
+    keyword whole rec yellow
+    keyword whole inherit yellow
+    keyword whole if yellow
+    keyword whole then yellow
+    keyword whole else yellow
+    keyword whole assert yellow
+    keyword whole or yellow
+
+    # Stałe
+    keyword whole true color213
+    keyword whole false color213
+    keyword whole null color213
+
+    # Funkcje wbudowane i często używane
+    keyword whole import brightcyan
+    keyword whole imports brightcyan
+    keyword whole builtins brightcyan
+    keyword whole throw brightcyan
+    keyword whole abort brightcyan
+    keyword whole map brightcyan
+    keyword whole toString brightcyan
+    keyword whole mkIf brightcyan
+    keyword whole mkMerge brightcyan
+    keyword whole mkForce brightcyan
+    keyword whole mkDefault brightcyan
+    keyword whole mkBefore brightcyan
+    keyword whole mkAfter brightcyan
+    keyword whole mkOption brightcyan
+    keyword whole mkEnableOption brightcyan
+    keyword whole mkPackageOption brightcyan
+
+    # Ścieżki: <nixpkgs>, ./plik, ../katalog/plik
+    keyword <nixpkgs> brightgreen
+    keyword ../\{abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_.-\}\[abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_./-\] brightgreen
+    keyword ./\{abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_.-\}\[abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_./-\] brightgreen
+
+    # Operatory i nawiasy
+    keyword ${ brightred
+    keyword ... brightcyan
+    keyword == white
+    keyword != white
+    keyword <= white
+    keyword >= white
+    keyword && white
+    keyword || white
+    keyword -> white
+    keyword ++ white
+    keyword // white
+    keyword = white
+    keyword ? white
+    keyword @ white
+    keyword ! white
+    keyword : white
+    keyword ; white
+    keyword , white
+    keyword { brightcyan
+    keyword } brightcyan
+    keyword [ brightcyan
+    keyword ] brightcyan
+    keyword ( brightcyan
+    keyword ) brightcyan
+
+# Komentarze
+context # \n color179
+    spellcheck
+context /\* \*/ color179
+    spellcheck
+
+# Tekst "..."
+context " " brightgreen
+    keyword \\\\ color213
+    keyword \\" color213
+    keyword \\$ color213
+    keyword \\n color213
+    keyword \\t color213
+    keyword ${*} brightred
+
+# Tekst wielowierszowy ''...''
+context '' '' brightgreen
+    keyword ''' color213
+    keyword ''$ color213
+    keyword ''\\ color213
+    keyword ${*} brightred

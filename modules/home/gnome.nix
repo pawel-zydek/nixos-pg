@@ -1,6 +1,6 @@
 { lib, pkgs, ... }:
 let
-  wallpaper = "file://${../../assets/wallpapers/Inne/Beskidy_1.JPG}";
+  wallpaper = "file://${../../assets/wallpapers/Inne/Beskidy.JPG}";
   ptyxisProfile = "5b3f0c6e9d2a4e718c4f1a7be02d6935";   # dowolny, stały identyfikator profilu
 
   # Menu aplikacji: foldery i ich zawartość (w kolejności wyświetlania)

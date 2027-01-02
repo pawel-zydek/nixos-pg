@@ -9,7 +9,7 @@ in
   # Używany przy instalacji (disko) i do generowania fileSystems.
   disko.devices.disk.main = {
     type = "disk";
-    device = "/dev/disk/by-id/nvme-Samsung_SSD_980_PRO_1TB_S5GXNF0WB12095W";
+    device = "/dev/disk/by-id/nvme-Samsung_SSD_980_PRO_1TB_S5GXNF0WB12095W"; # Dokładny dysk w laptopie
     content = {
       type = "gpt";
       partitions = {
